@@ -11,6 +11,7 @@ A curated list of unified LLM gateways, multimodal image/video APIs, real-time s
 - [OpenRouter](https://openrouter.ai/) — Unified interface for LLMs with OpenAI-compatible routing.
 - [Fal.ai](https://fal.ai/) — Generative media inference platform for image, video, and audio models.
 - [Together AI](https://www.together.ai/) — Cloud platform for running and fine-tuning open-source AI models.
+- [Beiluo API (北洛API)](https://beiluoxi.xyz/) — Independent, usage-billed API gateway for text and image models. Offers OpenAI-compatible, Anthropic Messages, and Gemini endpoints. [Integration guide](https://beiluoxi.xyz/help/_full.html) · [Model and group pricing (CNY)](https://beiluoxi.xyz/api/provider/pricing).
 
 ## Real-Time Search & SERP APIs for AI Agents
 
