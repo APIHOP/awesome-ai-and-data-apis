@@ -11,6 +11,7 @@ A curated list of unified LLM gateways, multimodal image/video APIs, real-time s
 - [OpenRouter](https://openrouter.ai/) — Unified interface for LLMs with OpenAI-compatible routing.
 - [Fal.ai](https://fal.ai/) — Generative media inference platform for image, video, and audio models.
 - [Together AI](https://www.together.ai/) — Cloud platform for running and fine-tuning open-source AI models.
+- [Kunavo](https://kunavo.com/docs) — API gateway for chat and asynchronous video generation with a shared key and job polling by ID.
 
 ## Real-Time Search & SERP APIs for AI Agents
 
