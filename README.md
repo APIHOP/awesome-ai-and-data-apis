@@ -9,6 +9,7 @@ A curated list of unified LLM gateways, multimodal image/video APIs, real-time s
   - [AI Installation Guide](https://apihop.ai/en/docs/api-reference/ai-installation-guide) · [Machine-Readable Catalog (`public-api-catalog.json`)](https://apihop.ai/docs/public-api-catalog.json)
   - Official Open-Source Integrations: [apihop-mcp-server](https://github.com/APIHOP/apihop-mcp-server) · [apihop-go SDK](https://github.com/APIHOP/apihop-go)
 - [OpenRouter](https://openrouter.ai/) — Unified interface for LLMs with OpenAI-compatible routing.
+- [MixAI](https://imixai.xyz/) — Hosted gateway for GPT, Claude, and Gemini with a [public catalog](https://imixai.xyz/api/pricing) of supported API formats by model.
 - [Fal.ai](https://fal.ai/) — Generative media inference platform for image, video, and audio models.
 - [Together AI](https://www.together.ai/) — Cloud platform for running and fine-tuning open-source AI models.
 
