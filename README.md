@@ -11,6 +11,8 @@ A curated list of unified LLM gateways, multimodal image/video APIs, real-time s
 - [OpenRouter](https://openrouter.ai/) — Unified interface for LLMs with OpenAI-compatible routing.
 - [Fal.ai](https://fal.ai/) — Generative media inference platform for image, video, and audio models.
 - [Together AI](https://www.together.ai/) — Cloud platform for running and fine-tuning open-source AI models.
+- [MiniMax Direct Relay](https://relay.xawd.my.id/) — Gateway with one API key and one prepaid balance for MiniMax text reasoning models (M2.7, M2.5, M3, M3.1-Flash and highspeed variants), OpenAI-compatible and Anthropic-compatible endpoints.
+  - [Public Pricing](https://relay.xawd.my.id/pricing.json) · [Usage Guide](https://relay.xawd.my.id/BUYER_API.md)
 
 ## Real-Time Search & SERP APIs for AI Agents
 
