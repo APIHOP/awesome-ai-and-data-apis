@@ -11,6 +11,7 @@ A curated list of unified LLM gateways, multimodal image/video APIs, real-time s
 - [OpenRouter](https://openrouter.ai/) — Unified interface for LLMs with OpenAI-compatible routing.
 - [Fal.ai](https://fal.ai/) — Generative media inference platform for image, video, and audio models.
 - [Together AI](https://www.together.ai/) — Cloud platform for running and fine-tuning open-source AI models.
+- [AI Panel](https://github.com/ai-dashboad/ai-panel) — MIT-licensed, self-hosted AI API gateway and token relay written in Go (Kratos) with a React console, with OpenAI and Anthropic compatibility and cross-protocol conversion, multi-upstream key pools with automatic failover, rate limits, and prepaid usage billing.
 
 ## Real-Time Search & SERP APIs for AI Agents
 
